@@ -1,0 +1,18 @@
+.bookingPage { max-width: 980px; }
+.demoNote { display: flex; align-items: center; gap: 9px; padding: 12px 14px; margin: 13px 0 19px; border-radius: 8px; background: #fbece7; color: #743121; font-size: .875rem; line-height: 1.6; }
+.confirmation { max-width: 680px; }
+.confirmedCard, .booking { padding: clamp(16px, 3vw, 29px); border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--white); }
+.confirmHeading { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 20px; }
+.confirmHeading h1 { font-size: clamp(1.25rem, 4vw, 1.7rem); }
+.confirmHeading p { color: var(--muted); margin-top: 4px; font-size: .875rem; }
+.confirmedCard h2, .booking h2 { font-size: 1.13rem; font-weight: 800; }
+.receipt { display: grid; margin: 12px 0 15px; }
+.receipt div { display: grid; grid-template-columns: minmax(100px, 1fr) minmax(0, 1.6fr); gap: 10px; padding: 9px 0; border-top: 1px solid var(--line); font-size: .875rem; }
+.receipt div:last-child { border-bottom: 1px solid var(--line); }
+.receipt dt { color: var(--muted); }
+.receipt dd { font-weight: 650; }
+.number { font-family: ui-monospace, monospace; overflow-wrap: anywhere; }
+.actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.list { display: grid; gap: 12px; margin-top: 16px; }
+.bookingTitle { display: flex; gap: 6px 16px; align-items: baseline; flex-wrap: wrap; justify-content: space-between; }
+.bookingTitle p { color: var(--brand-ink); font-size: .875rem; font-weight: 750; }

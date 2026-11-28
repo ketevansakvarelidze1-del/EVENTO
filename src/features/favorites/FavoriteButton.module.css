@@ -1,0 +1,13 @@
+.button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #e9e1e6;
+  border-radius: 50%;
+  background: var(--white);
+  color: var(--dark);
+}
+.button:hover { background: #fff2ee; }
+.button[aria-pressed='true'] { color: #ac321f; }
+.button[aria-pressed='true'] svg { fill: #ffb09f; }

@@ -1,0 +1,20 @@
+.layout { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(280px, 1fr); gap: 22px; align-items: start; }
+.fields, .summary { border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--white); }
+.fields { min-width: 0; display: grid; gap: 17px; padding: 23px; margin: 0; }
+.field { display: grid; gap: 6px; font-size: .875rem; }
+.field label { font-weight: 750; }
+.field input, .field select { width: 100%; min-width: 0; min-height: 46px; border: 1px solid #bdb6be; border-radius: 8px; padding: 8px 12px; background: var(--white); font-size: 1rem; }
+.field select { appearance: none; padding-right: 34px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23201d27' stroke-width='1.8'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); background-position: right 11px center; background-repeat: no-repeat; background-size: 19px; }
+.field input[type='number'] { max-width: 110px; }
+.field small { color: var(--muted); font-size: .8125rem; }
+.field [aria-invalid='true'] { border-color: var(--error); }
+.error { color: var(--error); line-height: 1.5; font-size: .875rem; }
+.summary img { width: 100%; height: auto; aspect-ratio: 5 / 2; object-fit: cover; border-radius: 15px 15px 0 0; }
+.summaryContent { display: grid; gap: 9px; padding: 19px; }
+.summary h2 { font-size: 1.15rem; font-weight: 820; }
+.when { display: flex; gap: 7px; align-items: center; color: var(--muted); font-size: .875rem; }
+.total { display: flex; justify-content: space-between; gap: 6px; font-weight: 800; padding-block: 13px; margin-top: 5px; border-top: 1px solid var(--line); }
+@media (max-width: 670px) {
+  .layout { grid-template-columns: minmax(0, 1fr); gap: 15px; }
+  .fields { padding: 17px; }
+}
